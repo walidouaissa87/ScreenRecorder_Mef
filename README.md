@@ -6,6 +6,8 @@
 
 ### [Download for Windows · Télécharger · تحميل البرنامج](https://github.com/walidouaissa87/ScreenRecorder_Mef/releases/latest)
 
+<p align="center"><a href="https://raw.githubusercontent.com/walidouaissa87/walidouaissa87.github.io/main/previews/screen-recorder.png"><img src="https://raw.githubusercontent.com/walidouaissa87/walidouaissa87.github.io/main/previews/screen-recorder.png" width="560" alt="تسجيل الشاشة أو منطقة محددة مع خيار الميكروفون"></a><br><em>تسجيل الشاشة أو منطقة محددة مع خيار الميكروفون</em></p>
+
 Record a window region or the full screen to MP4 with optional microphone audio.
 
 Enregistrez une zone ou tout l’écran en MP4 avec microphone en option.
@@ -22,7 +24,4 @@ Décompressez toute l’archive puis lancez le fichier EXE sans déplacer le dos
 | Alt+P | Pause / resume | Pause / reprise | إيقاف مؤقت أو متابعة |
 | Alt+S | Stop | Arrêter | إنهاء |
 
-
 [Report an issue · Signaler un problème · الإبلاغ عن مشكلة](https://github.com/walidouaissa87/ScreenRecorder_Mef/issues) · [Blog](https://dr-aissa-meflah.blogspot.com/)
-
-<img src="interface.png" alt="Screen Recorder Mef" width="550">
