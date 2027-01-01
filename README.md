@@ -24,3 +24,5 @@ Décompressez toute l’archive puis lancez le fichier EXE sans déplacer le dos
 
 
 [Report an issue · Signaler un problème · الإبلاغ عن مشكلة](https://github.com/walidouaissa87/ScreenRecorder_Mef/issues) · [Blog](https://dr-aissa-meflah.blogspot.com/)
+
+<img src="interface.png" alt="Screen Recorder Mef" width="550">
